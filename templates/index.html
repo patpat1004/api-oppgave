@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <title>bored-api</title>
+    <!-- Koble til CSS -->
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Aktivitets generator</h1>
+      <p class="fact">{{ fact }}</p>
+      <p class="length">Lengde: {{ length }} tegn</p>
+      <a href="/" class="button">Ny aktivitet!</a>
+    </div>
+  </body>
+</html>
